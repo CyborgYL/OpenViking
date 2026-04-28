@@ -1,0 +1,14 @@
+interface:
+  display_name: "OpenViking Memory"
+  short_description: "Recall OpenViking long-term memory"
+  default_prompt: "Use $openviking-memory to answer with relevant long-term memory."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "openviking-memory"
+      description: "Local MCP server exposing OpenViking memory tools"
+      transport: "stdio"
+
+policy:
+  allow_implicit_invocation: true

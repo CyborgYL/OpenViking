@@ -1,0 +1,33 @@
+{
+  "name": "openviking-memory",
+  "version": "0.1.0",
+  "description": "Codex plugin example for OpenViking long-term memory via MCP.",
+  "author": {
+    "name": "OpenViking",
+    "url": "https://github.com/volcengine/OpenViking"
+  },
+  "homepage": "https://github.com/volcengine/OpenViking",
+  "repository": "https://github.com/volcengine/OpenViking",
+  "license": "Apache-2.0",
+  "keywords": ["openviking", "memory", "mcp", "codex"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "OpenViking Memory",
+    "shortDescription": "Recall and manage OpenViking memory",
+    "longDescription": "Adds a Codex skill and MCP server for proactive OpenViking long-term memory recall, plus explicit memory store, forget, and health tools.",
+    "developerName": "OpenViking",
+    "category": "Productivity",
+    "capabilities": [
+      "Memory recall",
+      "Manual memory storage",
+      "Manual memory deletion",
+      "OpenViking health checks"
+    ],
+    "websiteURL": "https://github.com/volcengine/OpenViking",
+    "defaultPrompt": [
+      "Use OpenViking Memory to recall relevant long-term context before answering."
+    ],
+    "brandColor": "#2563EB"
+  }
+}
